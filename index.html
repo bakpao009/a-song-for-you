@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Song For You ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+:root{--cream:#f8f2e9;--paper:#fffaf3;--pink:#e9c8c5;--rose:#a96f72;--ink:#443b39;--muted:#8d7e79}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E")}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 8%;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+nav b{font-family:'Playfair Display';font-size:19px;letter-spacing:0;text-transform:none;color:var(--rose)}
+.hero{min-height:76vh;display:grid;place-items:center;text-align:center;padding:55px 20px 85px;position:relative}
+.eyebrow{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--rose)}
+h1{font:500 clamp(52px,10vw,104px)/1.02 'Playfair Display',serif;margin:22px 0 16px;letter-spacing:-3px}
+h1 em{color:var(--rose);font-weight:500}
+.hero p{max-width:440px;line-height:1.8;color:var(--muted);font-size:14px;margin:0 auto}
+.scroll{margin-top:42px;display:inline-block;color:var(--rose);text-decoration:none;font-size:11px;letter-spacing:2px;text-transform:uppercase;border-bottom:1px solid var(--pink);padding-bottom:8px}
+section{padding:75px 8%;max-width:1100px;margin:auto}.section-tag{text-align:center;color:var(--rose);font-size:10px;letter-spacing:3px;text-transform:uppercase}
+h2{text-align:center;font:500 clamp(30px,5vw,46px) 'Playfair Display',serif;margin:12px 0 35px}
+.player{max-width:650px;margin:auto;background:var(--paper);border:1px solid #eaded4;border-radius:8px;padding:24px;box-shadow:0 18px 50px #7b5d4b12}
+.player-top{display:flex;align-items:center;gap:22px}
+.vinyl{width:130px;height:130px;flex:0 0 130px;border-radius:50%;background:repeating-radial-gradient(circle,#282525 0 2px,#393333 3px 5px);display:grid;place-items:center;box-shadow:0 5px 15px #0002;animation:spin 8s linear infinite;animation-play-state:paused}
+.vinyl.playing{animation-play-state:running}.vinyl:after{content:"♡";display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--pink);color:#754e50;font-size:20px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.track small{color:var(--rose);letter-spacing:2px;text-transform:uppercase;font-size:9px}.track h3{font:500 27px 'Playfair Display';margin:7px 0}.track p{font-size:12px;color:var(--muted);margin:0}
+audio{width:100%;margin-top:22px;height:38px} .player-note{text-align:center;font-size:11px;color:var(--muted);margin:13px 0 0}
+.photo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:center}
+.polaroid{background:#fffdf9;padding:10px 10px 26px;box-shadow:0 8px 24px #59453b16;transform:rotate(var(--r));transition:.25s}
+.polaroid:hover{transform:rotate(0) translateY(-5px)}.polaroid img{width:100%;aspect-ratio:1/1.08;object-fit:cover;display:block;background:#eaded4}.polaroid p{text-align:center;font:italic 15px 'Playfair Display';margin:12px 0 0;color:#77615d}
+.letter{max-width:700px;margin:auto;background:var(--paper);padding:clamp(25px,6vw,55px);border:1px solid #eaded4;box-shadow:0 15px 45px #7b5d4b10;position:relative}
+.letter:before{content:"";position:absolute;inset:9px;border:1px solid #eaded4;pointer-events:none}
+.letter h3{text-align:center;font:italic 28px 'Playfair Display';color:var(--rose);margin:0 0 25px}.letter p{font:16px/2 'Playfair Display',serif;color:#655653;white-space:pre-line}
+.reply{text-align:center;background:#f0dfdc;padding:50px 20px;border-radius:5px}.reply p{color:#806d68;font-size:13px;line-height:1.8}.reply a{display:inline-block;margin-top:15px;padding:13px 24px;background:var(--rose);color:white;text-decoration:none;border-radius:2px;font-size:11px;letter-spacing:1px;text-transform:uppercase}
+footer{text-align:center;padding:45px 15px 55px;color:var(--muted);font:italic 17px 'Playfair Display'}
+@media(max-width:700px){nav{padding:18px 6%}.photo-grid{grid-template-columns:repeat(2,1fr);gap:15px}.player-top{gap:16px}.vinyl{width:100px;height:100px;flex-basis:100px}.track h3{font-size:22px}section{padding:60px 6%}}
+</style>
+</head>
+<body>
+<nav><b>little things ♡</b><span>for my favorite person</span></nav>
+<header class="hero">
+  <div>
+    <div class="eyebrow">a little gift, made with love</div>
+    <h1>A Song<br><em>For You.</em></h1>
+    <p>Kalau kata-kata kadang belum cukup untuk menjelaskan semuanya, biar halaman kecil ini yang menyampaikan sedikit dari apa yang aku rasakan.</p>
+    <a class="scroll" href="#music">listen to our little song ↓</a>
+  </div>
+</header>
+<section id="music">
+  <div class="section-tag">press play & think of us</div><h2>Our little soundtrack</h2>
+  <div class="player">
+    <div class="player-top"><div class="vinyl" id="vinyl"></div><div class="track"><small>dedicated to you</small><h3>A song for you</h3><p>one little song, a thousand feelings.</p></div></div>
+    <audio id="audio" controls preload="metadata"><source src="musik/lagu.mp3" type="audio/mpeg">Browser kamu tidak mendukung audio.</audio>
+    <p class="player-note">Ganti file musik/lagu.mp3 dengan lagu pilihanmu ♡</p>
+  </div>
+</section>
+<section id="memories">
+  <div class="section-tag">moments i want to keep</div><h2>Little pieces of us</h2>
+  <div class="photo-grid">
+    <div class="polaroid" style="--r:-3deg"><img src="photos/foto1.jpg" alt="Kenangan 1"><p>this moment ♡</p></div>
+    <div class="polaroid" style="--r:2deg"><img src="photos/foto2.jpg" alt="Kenangan 2"><p>my favorite view</p></div>
+    <div class="polaroid" style="--r:-2deg"><img src="photos/foto3.jpg" alt="Kenangan 3"><p>just us</p></div>
+    <div class="polaroid" style="--r:3deg"><img src="photos/foto4.jpg" alt="Kenangan 4"><p>little happiness</p></div>
+    <div class="polaroid" style="--r:2deg"><img src="photos/foto5.jpg" alt="Kenangan 5"><p>one to remember</p></div>
+    <div class="polaroid" style="--r:-3deg"><img src="photos/foto6.jpg" alt="Kenangan 6"><p>my safe place</p></div>
+    <div class="polaroid" style="--r:3deg"><img src="photos/foto7.jpg" alt="Kenangan 7"><p>another little story</p></div>
+    <div class="polaroid" style="--r:-2deg"><img src="photos/foto8.jpg" alt="Kenangan 8"><p>to be continued...</p></div>
+  </div>
+</section>
+<section id="letter">
+  <div class="section-tag">a letter from me to you</div><h2>For my ndutty</h2>
+  <article class="letter">
+    <h3>To my favorite person,</h3>
+    <p>Terima kasih sudah hadir dan menjadi bagian dari cerita hidupku. Terima kasih karena masih memilih bertahan, memahami, dan berjalan bersama meskipun ada hari-hari yang tidak selalu mudah.
+
+Aku tahu aku masih punya banyak kekurangan. Ada hal-hal yang mungkin belum bisa aku lakukan dengan baik, ada sikap dan kata-kata yang mungkin pernah membuat kamu kecewa. Maaf kalau selama ini aku belum selalu menjadi seseorang yang kamu butuhkan.
+
+Aku tidak bisa menjanjikan semuanya akan selalu sempurna, tapi aku ingin terus belajar menjadi lebih baik. Semoga kita bisa tumbuh bersama, saling mengerti, saling mendukung, dan tetap memilih untuk memperbaiki apa yang perlu diperbaiki.
+
+Kalau suatu hari kamu lupa betapa berharganya dirimu, semoga halaman kecil ini bisa mengingatkanmu bahwa kehadiranmu berarti. Aku sayang kamu, ndutty. Thank you for being part of my story. ♡</p>
+  </article>
+</section>
+<section>
+  <div class="reply"><div class="section-tag">one more thing</div><h2>A little space for you</h2><p>Kalau kamu sudah selesai melihat semuanya, aku juga ingin tahu apa yang kamu rasakan.<br>Tulis apa pun yang ingin kamu sampaikan di sini.</p><a href="MASUKKAN_LINK_GOOGLE_FORMS" target="_blank" rel="noopener">write me something ♡</a></div>
+</section>
+<footer>made with love, just for you ♡<br><small>— always a song for you —</small></footer>
+<script>
+const audio=document.getElementById('audio'),vinyl=document.getElementById('vinyl');
+audio.addEventListener('play',()=>vinyl.classList.add('playing'));
+audio.addEventListener('pause',()=>vinyl.classList.remove('playing'));
+audio.addEventListener('ended',()=>vinyl.classList.remove('playing'));
+</script>
+</body>
+</html>
